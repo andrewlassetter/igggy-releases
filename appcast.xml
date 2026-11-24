@@ -3,18 +3,28 @@
     <channel>
         <title>Igggy</title>
         <item>
-            <title>0.1.29</title>
-            <pubDate>Thu, 19 Nov 2026 12:38:26 -0800</pubDate>
-            <sparkle:version>2634</sparkle:version>
-            <sparkle:shortVersionString>0.1.29</sparkle:shortVersionString>
+            <title>0.1.30</title>
+            <pubDate>Tue, 24 Nov 2026 00:17:34 -0800</pubDate>
+            <sparkle:version>2765</sparkle:version>
+            <sparkle:shortVersionString>0.1.30</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in Igggy 0.1.29
+            <description sparkle:format="markdown"><![CDATA[## What's new in Igggy 0.1.30
 
-- **Qwen 3.5 9B writes your notes on a 24 GB Mac with your usual apps open.** Igggy used to start the model only when its whole 7.4 GB was free, which rarely happened during a workday, so notes after a call waited and Apple's model usually wrote them in the end. Now, on a Mac with 24 GB of memory, Qwen starts once about half of that is free and macOS isn't short on memory. When macOS says memory is tight, the note waits and starts at the first check that finds room. Macs with less than 24 GB keep the old check.
-- **A recording's audio leaves memory once it's transcribed.** Igggy used to hold a finished recording's audio until its note was saved, about 0.66 GB for each hour of the call, and that counted against the room the note writer needs. Now it's let go as soon as the transcript exists. With Keep audio recordings on, it stays until the audio file is saved, and if transcription fails it stays so Try again works.
+- **Igggy holds far less memory during and after a meeting.** While you record, each side of the call now goes only to its file on disk, so Igggy holds about 0.5 GB during an hour-long call instead of 2.5 GB, and Stop no longer pauses to gather the audio. After Stop, the transcript is read from those same files, so when the note writer starts after an hour's call, Igggy holds about 3 GB less than before. Between meetings the speech model lets go of its 0.5 GB and loads again in under a second when you press Record.
+- **Qwen 3.5 9B starts with less free memory.** It now needs about 6.9 GB free when it starts writing, down from 7.4 GB. A note it writes no longer leaves up to 0.65 GB behind until you quit Igggy, so a Mac that writes several notes a day keeps its room. In our test meetings its notes also had fewer claims the transcript didn't support.
+- **A quick note is replaced by a better one when your Mac has room.** When your Mac is too busy for Qwen and Apple Intelligence writes the note instead, its card now reads "A quick version for now". Within a day of the meeting, at a quiet moment, Igggy rewrites it with Qwen, shows the rewrite on the page while it writes, and says once that it did. It never does this while you record, or on battery below 20%. Your exported copy gets the new version too, unless you've edited it.
+- **Rewrite waits for memory too.** Pressing Rewrite when your Mac is too busy for Qwen now waits, up to three hours, and says when it will run, with Stop Waiting. When a rewrite fails, the page says why in words.
+- **Two Macs can share one library.** With your library in iCloud Drive, a Mac left open for days no longer writes its old copy of people's names and voices over what the other Mac learned. Each person's voice and name is saved on its own, so a day one Mac spends offline loses nothing. A note rewritten or renamed on one Mac is kept by the other, and new notes from the other Mac show up within about five minutes, without a relaunch. This works once both Macs are on 0.1.30.
+- **Setup looks for your library before making a new one.** Setup has a new step, "Where your notes live". It offers any Igggy library it finds, iCloud Drive included, and nothing is created until you continue. Settings → Library has Use Another Library, and when you switch away from a library that holds nothing yet, Igggy offers to move it to the Trash.
+- **Notes say what happened, not "Speaker 2" or "Others".** Qwen, Claude and OpenAI now follow one rule for people: a person Igggy knows is named where the sentence needs them, and anyone it doesn't know is left out while the fact stays ("Suggested a two-week pilot"). With every writer, Apple's included, a transcript label left in a note is taken out after it's written.
+- **Fewer Qwen notes fall back to another writer.** A full sentence where a list belongs no longer makes Igggy throw away a Qwen note; the sentence joins its section as written.
+- **Google Meet opens in the right Chrome profile.** When Chrome is your default browser and the meeting's account has its own Chrome profile, Join & Record opens the call in that profile.
+- **Saved recordings keep their length with AirPods.** With AirPods, a recording saved with Keep audio recordings came out almost three times too long, with the computer's sound slowed down. It's now the length of the meeting.
+- **A note written after a wait for memory finishes its page.** The recording's page now turns into the note, and its row leaves the Notes list, instead of staying stuck as if still writing.
+- **Setup changes.** On a Mac with 32 GB of memory or more, setup now offers Qwen 3.6, the best private note writer. On a Mac with less than 16 GB, setup says Igggy is designed for Macs with 16 GB of memory or more. Text across the app now uses whole-number sizes, so some lines read a little larger.
 ]]></description>
-            <enclosure url="https://github.com/andrewlassetter/igggy-releases/releases/download/v0.1.29/Igggy-0.1.29.dmg" length="28211301" type="application/octet-stream" sparkle:edSignature="yxXuLRsHFTnG1eR3+/tbg5tPvxvU0tzllDrvDKzZ3JSSYUGdQemZXsQRzt0Ya+XzkcBTduz8tKkL6sjQ5L7iCA=="/>
+            <enclosure url="https://github.com/andrewlassetter/igggy-releases/releases/download/v0.1.30/Igggy-0.1.30.dmg" length="29857504" type="application/octet-stream" sparkle:edSignature="YUirZLy2gPc1iwAfm1HcNcYLJkbVLXsNjzar0tmjoLqvcIWbPITqAM4W6XY8l/E0Uju/2Trfq3mkhIgx4K4yCw=="/>
         </item>
     </channel>
 </rss>
