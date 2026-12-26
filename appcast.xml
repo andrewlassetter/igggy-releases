@@ -3,25 +3,21 @@
     <channel>
         <title>Igggy</title>
         <item>
-            <title>0.1.31</title>
-            <pubDate>Thu, 03 Dec 2026 10:59:03 -0800</pubDate>
-            <sparkle:version>2801</sparkle:version>
-            <sparkle:shortVersionString>0.1.31</sparkle:shortVersionString>
+            <title>0.1.32</title>
+            <pubDate>Sat, 26 Dec 2026 12:26:50 -0800</pubDate>
+            <sparkle:version>2818</sparkle:version>
+            <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in Igggy 0.1.31
+            <description sparkle:format="markdown"><![CDATA[## What's new in Igggy 0.1.32
 
-- **Long notes read as a few themes.** Notes from long meetings, and every note from the smaller Qwen model (Qwen 3.5 9B), group their highlights under a few themes instead of one topic per part of the meeting, with two to five points under each. In our test meetings, the smaller model's notes also had fewer claims the transcript didn't support.
-- **Qwen 3.6 needs less free memory.** It now asks for about 0.9 GB less free memory before it writes a note, so on a 32 GB Mac a note waits for memory less often. Its notes are unchanged.
-- **A waiting note keeps Write now in reach.** On the page of a note that's waiting for memory, scrolling past its card brings up a bar at the bottom, "Waiting for memory · writing by" a time, with Write now. While another meeting records, the recording controls keep the bar and the queue count in the corner includes the waiting note.
-- **Links are read from their own site only.** When you add a link, Igggy reads the page without loading anything from other sites, such as another site's styles or embedded frames, and a page that tries to move Igggy to another site is read where it is.
-- **Speaker names: long quotes open and close.** On Confirm speaker names, click a quote that ends in "…" to read it whole; the rows below move down to make room, and a second click closes it. Elsewhere on a note, clicking a line that was cut short no longer draws its full text over the lines around it.
-- **The people row stays on one line.** A meeting with more than five people shows five faces, yours among them, then "+N" and the count, such as "9 people", all on one line. Click either to see everyone.
-- **The note holds still when a scroll bar appears.** With scroll bars set to always show, a note no longer shifts sideways when it grows long enough to scroll.
-- **The menu bar mark stays in the menu bar's own color while recording.** It still moves with your voice, now dark on a light menu bar and light on a dark one, so it reads clearly on any background.
-- **Add notes and Import match the rest of the app.** Their titles and corners follow Igggy's type and shapes, and the outline that shows while you drag a file over them keeps an even gap to the window's edge.
+- **Google Meet opens in the account you were invited with.** With more than one Google account signed in to your browser, Join & Record now opens Meet with the address on the calendar event. Before, Igggy used the address it saved when you connected the calendar. If your account signs in with a slightly different one, such as one with a dot, Meet opened in your default account.
+- **Meet links open faster in Chrome.** Igggy opens the link directly and no longer looks for a matching Chrome profile first. If your work account is signed in only in a separate Chrome profile, bring that profile's window to the front before you join.
+- **Action items read as instructions.** When Igggy can't tell who a speaker is, it leaves the speaker's label out of the note. An action item that lost its subject that way used to read "Will send the draft"; it now reads "Send the draft".
+- **Notes no longer borrow Igggy's own examples.** The instructions Igggy gives the Qwen, Claude and OpenAI models included made-up sentences, and one could turn up in a note as if someone had said it. Those sentences are gone.
+- **Confirm speaker names gives you more to go on.** When a person's longest turn is short, the card quotes two or three of their turns together. Someone who only ever said a few words at a time is marked "Spoke briefly".
 ]]></description>
-            <enclosure url="https://github.com/andrewlassetter/igggy-releases/releases/download/v0.1.31/Igggy-0.1.31.dmg" length="29882662" type="application/octet-stream" sparkle:edSignature="wraSo1kYYFekG801+aCl92b2T8EilyQuQHwULB4Zv2QgZoRG/BGGKt/2RQJPg42wtVtwwJ9Qp1JTMZnjdHvqAw=="/>
+            <enclosure url="https://github.com/andrewlassetter/igggy-releases/releases/download/v0.1.32/Igggy-0.1.32.dmg" length="29900712" type="application/octet-stream" sparkle:edSignature="fypFD6tkbA4cX3rUAlgsHBQiy4bRcePNr/6OojbSx3X8xM2tZdth2Y4Va4qog+lu9qxVWEyURBLxZLelXOOtBQ=="/>
         </item>
     </channel>
 </rss>
